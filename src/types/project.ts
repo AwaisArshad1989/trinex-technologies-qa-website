@@ -1,0 +1,42 @@
+export type ProjectMedia = {
+  type: "screenshot" | "video" | "report" | "architecture";
+  title: string;
+  src?: string;
+  poster?: string;
+  alt?: string;
+};
+
+export type Project = {
+  title: string;
+  slug: string;
+  category: string;
+  shortDescription: string;
+  domain: string;
+  platform: string;
+  projectType: "demonstration" | "professional";
+  featured: boolean;
+  overview: string;
+  businessProblem: string;
+  objectives: string[];
+  constraints: string[];
+  scope: string[];
+  responsibilities: string[];
+  deliverables: string[];
+  testingApproach: string[];
+  testTypes: string[];
+  technologies: string[];
+  automationFramework?: string;
+  integrations: string[];
+  screenshots: ProjectMedia[];
+  videos: ProjectMedia[];
+  reports: ProjectMedia[];
+  architectureDiagram?: ProjectMedia;
+  repositoryUrl?: string;
+  verifiedResults: string[];
+  defectsFound?: string[];
+  lessonsLearned: string[];
+  challengesAndSolutions: string[];
+  confidentialityStatus: "approved" | "not-approved" | "client-confidential";
+  publicationPermission: "approved" | "pending" | "not-required";
+  publicVisibility: boolean;
+};
